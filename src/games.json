@@ -1,0 +1,50 @@
+[
+  {
+    "repo": "shuangjielong",
+    "title": "霓虹破阵",
+    "subtitle": "Neon Breaker",
+    "category": "action",
+    "genre": "3D 横版格斗",
+    "description": "穿过雨夜码头的三个战区，用连击和闪避打倒码头监工。",
+    "createdAt": "2026-11-30T08:07:14Z",
+    "cover": "neon.webp"
+  },
+  {
+    "repo": "scanboom",
+    "title": "3D 扫雷",
+    "subtitle": "Scanboom",
+    "category": "puzzle",
+    "genre": "经典益智",
+    "description": "转动立体棋盘，循着数字标出地雷，翻开所有安全格。",
+    "createdAt": "2026-11-30T06:39:55Z",
+    "cover": "mines.webp"
+  },
+  {
+    "repo": "Play3D",
+    "title": "折光",
+    "subtitle": "Prism Break",
+    "category": "action",
+    "genre": "3D 打砖块",
+    "description": "操纵挡板接住弹球，打穿三组霓虹砖阵。",
+    "createdAt": "2026-11-27T06:37:56Z",
+    "cover": "prism.webp"
+  },
+  {
+    "repo": "yanlanjianghu",
+    "title": "烟岚江湖",
+    "category": "rpg",
+    "genre": "像素武侠 RPG",
+    "description": "走访山村、拜师习武，在像素江湖接下你的第一桩委托。",
+    "createdAt": "2026-11-16T05:57:34Z",
+    "cover": "wuxia.webp"
+  },
+  {
+    "repo": "doupocangqiong-webgame",
+    "title": "斗破苍穹 · 异火之路",
+    "category": "rpg",
+    "genre": "剧情动作 RPG",
+    "description": "从乌坦城出发，一路战斗、炼药，踏上寻找异火的旅程。",
+    "createdAt": "2026-10-10T14:37:37Z",
+    "cover": "flame.webp"
+  }
+]

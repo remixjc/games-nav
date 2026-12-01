@@ -10,6 +10,7 @@ const categories = new Map([
   ['action', '街机与动作'],
   ['puzzle', '益智'],
   ['rpg', '角色扮演'],
+  ['simulation', '模拟经营'],
 ]);
 const dateFormat = new Intl.DateTimeFormat('sv-SE', {
   timeZone: 'Asia/Shanghai',
@@ -98,7 +99,7 @@ await Promise.all([
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101210">
-  <meta name="description" content="remixjc 的浏览器游戏目录。探索街机动作、经典益智和角色扮演游戏，点击即可在线游玩。">
+  <meta name="description" content="remixjc 的浏览器游戏目录。探索街机动作、经典益智、角色扮演和模拟经营游戏，点击即可在线游玩。">
   <meta property="og:type" content="website">
   <meta property="og:title" content="游戏中心 · remixjc">
   <meta property="og:description" content="按新到旧浏览 remixjc 的网页游戏，点击即可在线游玩。">

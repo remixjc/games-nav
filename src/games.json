@@ -1,5 +1,14 @@
 [
   {
+    "repo": "night-market-hour",
+    "title": "收摊前一小时",
+    "category": "simulation",
+    "genre": "夜市经营",
+    "description": "带着 ¥120 开烤串摊，三轮进货、定价、接团单，算算收摊时赚了多少。",
+    "createdAt": "2026-12-01T05:28:29Z",
+    "cover": "night-market-hour.webp"
+  },
+  {
     "repo": "shuangjielong",
     "title": "霓虹破阵",
     "subtitle": "Neon Breaker",

@@ -8,7 +8,7 @@
 
 在 [src/games.json](src/games.json) 添加游戏资料，创建时间使用 GitHub 仓库的 `created_at`，封面放入 `src/covers/`。构建会按时间重新排序，并以北京时间显示日期。新增游戏前请确认仓库的 GitHub Pages 入口可访问。
 
-《霓虹破阵》和《3D 扫雷》的封面来自其线上游戏画面，其余封面取自各游戏仓库的预览截图。站点设计见 [设计规范](docs/design-spec.md)。
+封面取自各游戏当前上线的实机画面，裁切后以 WebP 保存。站点设计见 [设计规范](docs/design-spec.md)。
 
 ## 构建与发布
 

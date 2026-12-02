@@ -1,5 +1,14 @@
 [
   {
+    "repo": "game-legends",
+    "title": "传奇红名村",
+    "category": "rpg",
+    "genre": "复古动作 RPG",
+    "description": "在红名村校场挑战好友或 AI，出村刷怪、拾取装备，再去红魔禁地挑战首领。",
+    "createdAt": "2026-12-02T07:36:31Z",
+    "cover": "game-legends.webp"
+  },
+  {
     "repo": "night-market-hour",
     "title": "收摊前一小时",
     "category": "simulation",

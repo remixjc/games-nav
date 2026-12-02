@@ -1,5 +1,14 @@
 [
   {
+    "repo": "game-god",
+    "title": "九霄问道",
+    "category": "rpg",
+    "genre": "国风回合制 RPG",
+    "description": "从青云剑宗出发，习法术、破境界，闯幽冥秘境夺回九霄残卷。",
+    "createdAt": "2026-12-02T09:24:27Z",
+    "cover": "game-god.webp"
+  },
+  {
     "repo": "game-legends",
     "title": "传奇红名村",
     "category": "rpg",

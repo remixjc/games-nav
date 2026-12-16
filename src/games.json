@@ -1,5 +1,15 @@
 [
   {
+    "repo": "corebreak",
+    "title": "逆核战线",
+    "subtitle": "Corebreak",
+    "category": "action",
+    "genre": "横版机甲格斗",
+    "description": "驾驶「破晓」机甲，从六种技能中装配三种，突破三道防线，摧毁终极 AI 核心。",
+    "createdAt": "2026-12-16T09:07:29Z",
+    "cover": "corebreak.webp"
+  },
+  {
     "repo": "game-god",
     "title": "九霄问道",
     "category": "rpg",
